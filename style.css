@@ -1,0 +1,91 @@
+body{
+    display: grid;
+    color: wheat;
+    background-color: black;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(6,1fr);
+    gap: 0px;
+    padding: 0;
+    
+}
+
+header{
+    grid-row: 1/2;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    background-color: black;
+    z-index: 200;
+    font-family:cursive;
+    
+}
+
+main{
+    display: grid;
+    grid-row: 2/6;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 10px;
+    background-color: antiquewhite;
+    color: dimgray;
+   
+}
+@media screen and (max-width:1400px){
+
+    main{
+    display: flexbox;
+}
+
+.section1,.section2,.section3{
+    
+    display: inline;
+}
+
+
+}
+.section1{
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+.section2{
+    grid-column: 2/3;
+    grid-row: 1/2;
+  
+}
+
+.section3{
+    background-image: url(images/TJN.PNG);
+    background-size: cover;
+    background-position: center;
+    color: black;
+    grid-column: 3/4;
+    grid-row: 1/2;
+    overflow: auto;
+    
+}
+
+.div{
+    border: solid black 2px;
+    border-radius: 10px;
+      padding: 0;
+    margin-bottom:  8px;
+    box-shadow: 5px 5px black;
+}
+
+footer{
+    grid-row: 6/7;
+    
+}
+footer p{
+    display: inline;
+}
+a{text-decoration: none;
+color: black;
+display: block;
+position: fixed;
+top:90%;
+left: 88%;
+border: solid antiquewhite;
+background-color: antiquewhite;
+}
+
